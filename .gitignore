@@ -1,0 +1,61 @@
+# Windows and OneDrive metadata
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.tmp
+~$*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Flask
+instance/
+.webassets-cache
+
+# Node / React
+node_modules/
+optichain-ui/node_modules/
+build/
+optichain-ui/build/
+coverage/
+optichain-ui/coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+optichain-ui/dev-server.log
+optichain-ui/dev-server.err.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Archives generated for submission
+*.zip
